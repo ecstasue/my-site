@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои контакты</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            rounded: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            margin: 12px 0;
+            rounded: 10px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-icon {
+            width: 30px;
+            height: 30px;
+            background: #667eea;
+            color: white;
+            rounded: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 14px;
+        }
+        
+        .contact-text {
+            color: #333;
+            font-size: 16px;
+        }
+        
+        .contact-text a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .contact-text a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Имя Фамилия</h1>
+        <p class="subtitle">Свяжитесь с мне</p>
+        
+        <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+                <a href="tel:+7XXXXXXXXXX">+7 XXX XXX-XX-XX</a>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-text">
+                <a href="mailto:your@email.com">your@email.com</a>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-icon">💬</div>
+            <div class="contact-text">
+                <a href="https://t.me/yourname" target="_blank">@yourname (Telegram)</a>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div class="contact-text">
+                <a href="https://yourdomain.ru" target="_blank">yourdomain.ru</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
